@@ -138,5 +138,5 @@ déployer une application installable
 
 ### Cliquez sur l'image pour voir la vidéo de test :
 
-[![Voir la démo](screens/video-demo.jpeg)](demo/test-application.mp4)
+[![Voir la démo](screens/video-demo.jpeg)](https://media.githubusercontent.com/media/fadwa9792/App-plateforme_e-learning/main/demo/test-application.mp4)
 
